@@ -1,0 +1,3 @@
+# Raw backfill downloads (re-creatable with scripts/backfill.sh)
+data/
+__pycache__/
